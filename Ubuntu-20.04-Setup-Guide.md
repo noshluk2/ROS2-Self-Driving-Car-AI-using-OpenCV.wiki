@@ -49,7 +49,6 @@ source /path/to/ROS2-Self-Driving-Car-AI-using-OpenCV/install/setup.bash
    * Next terminal
  ```
  ros2 run self_driving_car_pkg computer_vision_node
-
  ```
 
 #### **4) Launching Project (Satellite Navigation)**
@@ -59,5 +58,4 @@ source /path/to/ROS2-Self-Driving-Car-AI-using-OpenCV/install/setup.bash
    * Next terminal
  ```
  ros2 run self_driving_car_pkg sdc_V2
-
  ```
